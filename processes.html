@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Semiconductor Processes – AI in Semiconductor Manufacturing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wafer-bg wafer-bg--top"></div>
+  <div class="wafer-bg wafer-bg--bottom"></div>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="nav-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-wafer"></div>
+          <div>
+            <div class="brand-text-main">AI in Semiconductor Manufacturing</div>
+            <div class="brand-text-sub">Processes · Spring 2026</div>
+          </div>
+        </a>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="processes.html" class="active">Processes</a>
+          <a href="systems.html">Fab Systems &amp; AI</a>
+          <a href="schedule.html">Schedule</a>
+          <a href="keynote.html">Keynote</a>
+          <a href="history.html">History</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="page-hero">
+      <div class="hero-kicker">Page · 1</div>
+      <h1>Semiconductor Processes – Animated Intuition</h1>
+      <p class="hero-subtitle">
+        Six core front‑end process areas with small wafer‑style animations that show what happens physically,
+        so students from different backgrounds can follow the AI use cases later.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="section-title">
+          Six Major Wafer‑Fab Process Areas
+          <span class="badge">Concept animations</span>
+        </div>
+        <p class="section-subtitle">
+          Each card has a tiny animation to hint at what the step does to the wafer.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <article class="card process-card">
+          <div class="process-icon oxidation" aria-hidden="true"></div>
+          <div>
+            <h3>1. Wafer Preparation &amp; Oxidation</h3>
+            <ul class="list-tight">
+              <li>Start from bare wafers, clean surfaces, and grow base oxide layers.</li>
+              <li>Animation: a glowing ring expands, representing oxide growth.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card process-card">
+          <div class="process-icon lithography" aria-hidden="true"></div>
+          <div>
+            <h3>2. Photolithography</h3>
+            <ul class="list-tight">
+              <li>Spin photoresist, expose, and develop patterns.</li>
+              <li>Animation: a scanning exposure bar moves across a patterned field.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card process-card">
+          <div class="process-icon etch" aria-hidden="true"></div>
+          <div>
+            <h3>3. Etching</h3>
+            <ul class="list-tight">
+              <li>Remove selected material to transfer patterns into films.</li>
+              <li>Animation: a sweeping front gradually removes the top layer.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card process-card">
+          <div class="process-icon deposition" aria-hidden="true"></div>
+          <div>
+            <h3>4. Deposition</h3>
+            <ul class="list-tight">
+              <li>Deposit dielectrics or metals by CVD, PVD, or ALD.</li>
+              <li>Animation: a film grows upward, representing thickness build‑up.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card process-card">
+          <div class="process-icon implant" aria-hidden="true"></div>
+          <div>
+            <h3>5. Doping / Implantation</h3>
+            <ul class="list-tight">
+              <li>Change electrical properties with ion implantation and annealing.</li>
+              <li>Animation: a beam from the side “injects” ions into the wafer.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card process-card">
+          <div class="process-icon cmp" aria-hidden="true"></div>
+          <div>
+            <h3>6. CMP &amp; Clean</h3>
+            <ul class="list-tight">
+              <li>Polish surfaces flat and remove particles or slurry.</li>
+              <li>Animation: a patterned line oscillates and becomes smoother.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="section-title">
+          Wafer Flow Through the Line
+          <span class="badge">One wafer, many steps</span>
+        </div>
+        <p class="section-subtitle">
+          This simple “train track” is a reference point for VM, PdM, and yield data later in the course.
+        </p>
+      </div>
+
+      <div class="process-flow">
+        <p style="font-size:0.82rem;color:var(--muted);">
+          Follow the moving wafer – at each stop, metrology or inspection can sample quality,
+          feeding the smart systems you will design in projects.
+        </p>
+        <div class="process-track">
+          <div class="process-line"></div>
+          <div class="process-wafer" aria-hidden="true"></div>
+          <div class="process-steps">
+            <div class="process-step">
+              <div class="process-step-circle"></div>
+              Oxidation / Prep
+            </div>
+            <div class="process-step">
+              <div class="process-step-circle"></div>
+              Lithography
+            </div>
+            <div class="process-step">
+              <div class="process-step-circle"></div>
+              Etch
+            </div>
+            <div class="process-step">
+              <div class="process-step-circle"></div>
+              Deposition
+            </div>
+            <div class="process-step">
+              <div class="process-step-circle"></div>
+              Implant
+            </div>
+            <div class="process-step">
+              <div class="process-step-circle"></div>
+              CMP
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © Spring 2026 · Chin‑Yih Lin. Semiconductor Processes · AI Modeling in Semiconductor Manufacturing.
+  </footer>
+</body>
+</html>

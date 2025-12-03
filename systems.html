@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fab Systems & Smart AI – AI in Semiconductor Manufacturing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wafer-bg wafer-bg--top"></div>
+  <div class="wafer-bg wafer-bg--bottom"></div>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="nav-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-wafer"></div>
+          <div>
+            <div class="brand-text-main">AI in Semiconductor Manufacturing</div>
+            <div class="brand-text-sub">Fab Systems &amp; AI · Spring 2026</div>
+          </div>
+        </a>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="processes.html">Processes</a>
+          <a href="systems.html" class="active">Fab Systems &amp; AI</a>
+          <a href="schedule.html">Schedule</a>
+          <a href="keynote.html">Keynote</a>
+          <a href="history.html">History</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="page-hero">
+      <div class="hero-kicker">Page · 2</div>
+      <h1>From Classic Fab Systems to Smart AI Systems</h1>
+      <p class="hero-subtitle">
+        First we classify existing fab systems such as MES, APC/SPC, FDC, and YMS,
+        then we introduce specialized AI‑driven systems and the modeling toolbox behind them.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="section-title">
+          Core Fab Information &amp; Control Systems
+          <span class="badge">What already runs the line</span>
+        </div>
+        <p class="section-subtitle">
+          These systems are the backbone of a modern fab. Every smart system you build in this course
+          will connect to one or more of them.
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card sys-card">
+          <div class="sys-icon mes" aria-hidden="true"></div>
+          <div>
+            <h3>MES (Manufacturing Execution System)</h3>
+            <ul class="list-tight">
+              <li>Tracks lots, routes, WIP, and priorities.</li>
+              <li>Implements dispatch rules, holds, and release logic.</li>
+              <li>Provides context for almost every smart‑fab decision.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card sys-card">
+          <div class="sys-icon apc" aria-hidden="true"></div>
+          <div>
+            <h3>APC / Run‑to‑Run &amp; SPC</h3>
+            <ul class="list-tight">
+              <li>Run‑to‑run controllers adjust recipes between lots.</li>
+              <li>SPC watches distributions and catches drifts.</li>
+              <li>Time‑series models and VM predictions plug in here.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card sys-card">
+          <div class="sys-icon fdc" aria-hidden="true"></div>
+          <div>
+            <h3>FDC &amp; Equipment Engineering</h3>
+            <ul class="list-tight">
+              <li>Fault detection on high‑frequency trace and sensor data.</li>
+              <li>Tool states, alarms, and maintenance histories.</li>
+              <li>Key data source for PdM models using TS foundation models.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card sys-card">
+          <div class="sys-icon yms" aria-hidden="true"></div>
+          <div>
+            <h3>Yield Management System (YMS)</h3>
+            <ul class="list-tight">
+              <li>Inline data, wafer maps, parametric and final tests.</li>
+              <li>Excursion tracking and yield trending.</li>
+              <li>Where GNN + XGBoost root‑cause models will be applied.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card sys-card">
+          <div class="sys-icon data" aria-hidden="true"></div>
+          <div>
+            <h3>Data Platforms &amp; Scheduling Engines</h3>
+            <ul class="list-tight">
+              <li>Historians, data lakes, and notebooks for analysis.</li>
+              <li>Scheduling systems for re‑entrant line control.</li>
+              <li>Targets for RL / MORL‑based dispatch policies.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="section-title">
+          Specialized Smart Systems in This Course
+          <span class="badge">Built on top of core systems</span>
+        </div>
+        <p class="section-subtitle">
+          These are the AI‑enabled systems students will prototype using course data.
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card smart-card">
+          <div class="mini-anim yield-anim" aria-hidden="true">
+            <span class="yield-bar"></span>
+            <span class="yield-bar"></span>
+            <span class="yield-bar"></span>
+          </div>
+          <div>
+            <h3>Yield Intelligence System</h3>
+            <ul class="list-tight">
+              <li>Integrate YMS data: inline metrics, wafer maps, and end‑of‑line tests.</li>
+              <li>Detect yield loss and rank likely root causes.</li>
+              <li>Use GNN + XGBoost to combine fab‑graph structure with tabular features.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card smart-card">
+          <div class="mini-anim vm-anim" aria-hidden="true"></div>
+          <div>
+            <h3>Virtual Metrology (VM)</h3>
+            <ul class="list-tight">
+              <li>Predict CD, thickness, or film properties from recipes and traces.</li>
+              <li>Use transformer‑based regression models (sequence‑to‑value) that attend over recipe steps and trace segments.</li>
+              <li>Provide prediction intervals that can feed APC / SPC for faster and safer feedback.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card smart-card">
+          <div class="mini-anim pdm-anim" aria-hidden="true"></div>
+          <div>
+            <h3>Predictive Maintenance (PdM)</h3>
+            <ul class="list-tight">
+              <li>Model tool health from multivariate time series and alarms.</li>
+              <li>Apply time‑series foundation models to estimate remaining useful life (RUL) and risk scores.</li>
+              <li>Support maintenance timing decisions under production constraints.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card smart-card">
+          <div class="mini-anim dt-anim" aria-hidden="true"></div>
+          <div>
+            <h3>Digital Twin &amp; Simulation Models</h3>
+            <ul class="list-tight">
+              <li>Build surrogate twins using deep feature extraction networks on simulation or historical data.</li>
+              <li>Fit Gaussian Process models on the learned features for multi‑objective optimization of recipes and policies.</li>
+              <li>Use Bayesian optimization loops on top of the GP twin to explore trade‑offs safely before touching the real line.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="section-title">
+          Modeling Toolbox Used in the Course
+          <span class="badge">Systems → methods</span>
+        </div>
+        <p class="section-subtitle">
+          We emphasize a few families of models that are practical for fabs, instead of listing every algorithm.
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>Time‑Series Foundation Models (TSFM)</h3>
+          <ul class="list-tight">
+            <li>Transformer‑style models trained across many tools and products.</li>
+            <li>Core tool for PdM (health monitoring, RUL) and KPI forecasting.</li>
+            <li>Provides contextual embeddings that can be reused in other tasks.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-highlight">TSFM</span>
+            <span class="tag">PdM</span>
+            <span class="tag">Forecasting</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>GNN + XGBoost for Root Cause &amp; Yield</h3>
+          <ul class="list-tight">
+            <li>GNNs model fab graphs (tools, routes, and process steps) to capture structure.</li>
+            <li>Features from the graph and process data feed into XGBoost for ranking root causes.</li>
+            <li>Helps answer “which tools / layers / routes most likely caused this excursion?”</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-highlight">GNN</span>
+            <span class="tag">XGBoost</span>
+            <span class="tag">Root cause</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>RL &amp; MORL for Control &amp; Scheduling</h3>
+          <ul class="list-tight">
+            <li>RL agents learn dispatching and scheduling policies in digital twins.</li>
+            <li>MORL handles trade‑offs between cycle time, WIP, yield risk, and energy.</li>
+            <li>Policies are validated offline before any real fab deployment.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-highlight">RL</span>
+            <span class="tag">MORL</span>
+            <span class="tag">Dispatch</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Transformers, RAG &amp; Multimodal Fusion</h3>
+          <ul class="list-tight">
+            <li>Transformers for generic prediction tasks on tabular and sequence data (including VM models).</li>
+            <li>RAG (retrieval‑augmented generation) for fab Q&amp;A, runbooks, and troubleshooting.</li>
+            <li>Multimodal fusion of wafer maps, sensor traces, and text logs via shared embeddings or cross‑attention.</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag tag-highlight">RAG</span>
+            <span class="tag">Multimodal</span>
+            <span class="tag">Fusion</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © Spring 2026 · Chin‑Yih Lin. Fab Systems &amp; AI · AI Modeling in Semiconductor Manufacturing.
+  </footer>
+</body>
+</html>

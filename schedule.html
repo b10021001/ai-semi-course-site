@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Weekly Schedule & Assessments – AI in Semiconductor Manufacturing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wafer-bg wafer-bg--top"></div>
+  <div class="wafer-bg wafer-bg--bottom"></div>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <div class="nav-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-wafer"></div>
+          <div>
+            <div class="brand-text-main">AI in Semiconductor Manufacturing</div>
+            <div class="brand-text-sub">Schedule · Spring 2026</div>
+          </div>
+        </a>
+        <nav class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="processes.html">Processes</a>
+          <a href="systems.html">Fab Systems &amp; AI</a>
+          <a href="schedule.html" class="active">Schedule</a>
+          <a href="keynote.html">Keynote</a>
+          <a href="history.html">History</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="page-hero">
+      <div class="hero-kicker">Page · 3</div>
+      <h1>Weekly Schedule &amp; Assessments</h1>
+      <p class="hero-subtitle">
+        A 15‑week plan with two exams, two written reports, and one week of spring break. Exact dates
+        can be adjusted to your university calendar.
+      </p>
+    </section>
+
+    <section class="section">
+      <div class="section-header">
+        <div class="section-title">
+          Week‑by‑Week Overview
+          <!-- <span class="badge"></span> -->
+        </div>
+        <p class="section-subtitle">
+          Use this as a template; you can tweak topics or move assessments as needed.
+        </p>
+      </div>
+
+      <div class="week-grid">
+        <div class="week-row">
+          <div class="week-label">W1</div>
+          <div>
+            <div class="week-topic">Course Intro &amp; Fab Overview</div>
+            <p class="week-note">
+              Syllabus, grading, project structure. High‑level fab tour, KPIs, and data sources.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row">
+          <div class="week-label">W2</div>
+          <div>
+            <div class="week-topic">Six Major Processes &amp; Metrology</div>
+            <p class="week-note">
+              Oxidation, litho, etch, deposition, implant, CMP. Where metrology and inspection live.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row">
+          <div class="week-label">W3</div>
+          <div>
+            <div class="week-topic">Fab Systems: MES, APC/SPC, FDC, YMS</div>
+            <p class="week-note">
+              Classic fab IT and control stack. Connect each system to data fields used in modeling.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row">
+          <div class="week-label">W4</div>
+          <div>
+            <div class="week-topic">Time‑Series Foundation Models (TSFM)</div>
+            <p class="week-note">
+              TSFM concepts, sensor data, and how they support PdM compared to simple baselines.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row">
+          <div class="week-label">W5</div>
+          <div>
+            <div class="week-topic">Virtual Metrology with Transformer‑Based Regression</div>
+            <p class="week-note">
+              Sequence‑to‑value transformers for predicting CD / thickness / film properties from recipe and trace data,
+              including uncertainty estimates for SPC / APC.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row">
+          <div class="week-label">W6</div>
+          <div>
+            <div class="week-topic">Yield Data, GNN &amp; XGBoost Root‑Cause</div>
+            <p class="week-note">
+              YMS data, wafer maps, fab graph construction, and GNN + XGBoost for ranking suspects.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row week-row--assess">
+          <div class="week-label">W7</div>
+          <div>
+            <div class="week-topic">Midterm Exam</div>
+            <p class="week-note">
+              Closed‑book midterm on fab basics, core systems, TSFM concepts, VM ideas, and yield modeling.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row week-row--break">
+          <div class="week-label">W8</div>
+          <div>
+            <div class="week-topic">Spring Break – No Class</div>
+            <p class="week-note">
+              Students can consolidate notes and refine project ideas; no homework due.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row">
+          <div class="week-label">W9</div>
+          <div>
+            <div class="week-topic">Digital Twins &amp; Deep Feature + GP Models</div>
+            <p class="week-note">
+              Deep feature extraction networks for surrogate twins, Gaussian Process regression on features,
+              and multi‑objective Bayesian optimization loops for recipes and policies.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row">
+          <div class="week-label">W10</div>
+          <div>
+            <div class="week-topic">RL / MORL for Dispatch &amp; Control</div>
+            <p class="week-note">
+              RL basics, reward design, multi‑objective trade‑offs between cycle time, WIP and risk.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row week-row--assess">
+          <div class="week-label">W11</div>
+          <div>
+            <div class="week-topic">Project Milestone Report (Report 1)</div>
+            <p class="week-note">
+              Teams submit a 4–6 page milestone report: data understanding, baseline TSFM / transformer / GNN / XGBoost models,
+              and early results for one smart‑fab system.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row">
+          <div class="week-label">W12</div>
+          <div>
+            <div class="week-topic">Transformers, RAG &amp; Multimodal Fusion</div>
+            <p class="week-note">
+              Using transformers for prediction, RAG for troubleshooting agents, and fusion of wafer maps,
+              sensor traces, and text logs.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row">
+          <div class="week-label">W13</div>
+          <div>
+            <div class="week-topic">MLOps &amp; Deployment in Fabs</div>
+            <p class="week-note">
+              Experiment tracking, model versioning, monitoring, and governance under NDA / data‑sharing constraints.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row week-row--assess">
+          <div class="week-label">W14</div>
+          <div>
+            <div class="week-topic">Final Project Presentations &amp; Report (Report 2)</div>
+            <p class="week-note">
+              Teams present their smart‑fab system (yield / VM / PdM / twin). Final written report due at the end of the week.
+            </p>
+          </div>
+        </div>
+
+        <div class="week-row week-row--assess">
+          <div class="week-label">W15</div>
+          <div>
+            <div class="week-topic">Final Exam</div>
+            <p class="week-note">
+              Comprehensive exam on modeling ideas (TSFM, transformer‑based VM, GNN, XGBoost, RL / MORL, RAG, multimodal fusion)
+              and their connection to fab systems.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    © Spring 2026 · Chin‑Yih Lin. Weekly Schedule · AI Modeling in Semiconductor Manufacturing.
+  </footer>
+</body>
+</html>
